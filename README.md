@@ -8,7 +8,7 @@ A Python bot that monitors course availability on the PSUT student portal and no
 
 - 🔐 Logs into the PSUT student portal automatically
 - 🔍 Monitors selected courses across multiple pages
-- ⏱️ Runs continuously (default: every 5 minutes)
+- ⏱️ Runs continuously (default: every 30 minutes)
 - 🔔 Instant notifications via:
   - Telegram (private bot)
   - Desktop notifications
@@ -55,7 +55,7 @@ psut-course-detector/
 
 ### 1️⃣ Install Python
 
-Make sure **Python 3.9+** is installed:
+Make sure **Python 3.X+** is installed:
 ```bash
 python --version
 ```
@@ -102,7 +102,7 @@ REQUIRED_COURSES = [
     {"course_no": "654321"}
 ]
 
-CHECK_INTERVAL = 300  # 5 minutes in seconds
+CHECK_INTERVAL = 1800  # 30 minutes in seconds
 ```
 
 You can also enable or disable:
