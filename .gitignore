@@ -1,3 +1,6 @@
 ./course_registration.log
 ./continuous_monitoring.log
-.venv
+.venv.env
+courses.json
+register.log
+debug/

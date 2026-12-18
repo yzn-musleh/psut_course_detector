@@ -143,3 +143,19 @@ You are free to use, modify, and distribute it.
 
 Issues, improvements, and suggestions are welcome.  
 If this project helped you, consider giving it a ⭐ on GitHub.
+
+---
+
+## ⚡ Auto-register (register.py)
+
+Signs you up for your chosen sections the moment add/drop opens, so you don't need to be at the portal.
+
+1. `pip install -r requirements.txt` (needs Google Chrome installed)
+2. `cp courses.example.json courses.json` and list your courses **in priority order**, each with its sections in priority order (backups after the first). An empty `sections` list means any section. `"any_section_fallback": true` tries any other open section after your listed ones.
+3. `cp .env.example .env` and add your username (and password, or leave it empty to be asked at start).
+4. Test tonight: `python register.py --dry-run --now` logs in, lists your sections with seats, and never clicks add.
+5. Start it before you leave: `python register.py` (waits until `start_at` Amman time, logs in ~2.5 min early, presses search every 3 s until the add links appear, then registers).
+
+Useful flags: `--start 10:00`, `--headless`, `--poll 3`, `--give-up 30` (minutes after opening), `--login-early 150` (seconds).
+
+Results print at the end, go to `register.log`, and to Telegram if configured. A copy of the page is saved in `debug/` when something goes wrong.

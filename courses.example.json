@@ -1,0 +1,8 @@
+{
+  "start_at": "10:00",
+  "courses": [
+    {"course_no": "27353", "name": "Signals & Systems", "sections": ["1"]},
+    {"course_no": "11323", "name": "Database", "sections": ["1", "3"]},
+    {"course_no": "20231", "name": "Math (3)", "sections": ["2"], "any_section_fallback": false}
+  ]
+}
